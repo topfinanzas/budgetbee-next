@@ -1,0 +1,3 @@
+overrides:
+  # Next 15 accepts sharp ^0.34.3; force the patched libvips/libheif/librsvg release.
+  sharp: ^0.35.5
