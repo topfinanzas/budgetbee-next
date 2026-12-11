@@ -241,9 +241,11 @@ export default function RootLayout({
         </NavigationProvider>
         {/*</PreloaderProvider>*/}
         {/* TOP Genius video pilot: next/script appends it at the end of <body>;
-            a raw <script async> would be hoisted to <head> by React 19. */}
+            a raw <script async> would be hoisted to <head> by React 19.
+            The id must not be "top-genius-video": the script mounts the player
+            inside any element with that id. */}
         <Script
-          id="top-genius-video"
+          id="top-genius-video-loader"
           src="https://topnetworks.co/genius/genius-video.js"
           strategy="afterInteractive"
           data-ad-unit="/23062212598/genius_video"
