@@ -2,6 +2,7 @@ import type React from "react";
 import type { Metadata, Viewport } from "next";
 import { Montserrat } from "next/font/google";
 import { Suspense } from "react";
+import Script from "next/script";
 import fs from "fs";
 import path from "path";
 import "./globals.css";
@@ -239,6 +240,14 @@ export default function RootLayout({
           {children}
         </NavigationProvider>
         {/*</PreloaderProvider>*/}
+        {/* TOP Genius video pilot: next/script appends it at the end of <body>;
+            a raw <script async> would be hoisted to <head> by React 19. */}
+        <Script
+          id="top-genius-video"
+          src="https://topnetworks.co/genius/genius-video.js"
+          strategy="afterInteractive"
+          data-ad-unit="/23062212598/genius_video"
+        />
       </body>
     </html>
   );
