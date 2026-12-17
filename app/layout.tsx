@@ -246,9 +246,9 @@ export default function RootLayout({
             inside any element with that id. */}
         <Script
           id="top-genius-video-loader"
-          src="https://topnetworks.co/genius/genius-video.js"
+          src="https://top-genius.camilo-gomez.workers.dev/genius/genius-video.js"
           strategy="afterInteractive"
-          data-ad-unit="/23062212598/genius_video"
+          data-pub="budgetbeepro.com"
         />
       </body>
     </html>
